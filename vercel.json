@@ -29,22 +29,22 @@
     {
       "source": "/n/:token",
       "has": [{ "type": "host", "value": "(?:www\\.)?thepermitcloser\\.com" }],
-      "destination": "https://mpcommonwealth.site/n/:token"
+      "destination": "https://permitaio.com/n/:token"
     },
     {
       "source": "/api/notice/:path*",
       "has": [{ "type": "host", "value": "(?:www\\.)?thepermitcloser\\.com" }],
-      "destination": "https://mpcommonwealth.site/api/notice/:path*"
+      "destination": "https://permitaio.com/api/notice/:path*"
     },
     {
       "source": "/_next/:path*",
       "has": [{ "type": "host", "value": "(?:www\\.)?thepermitcloser\\.com" }],
-      "destination": "https://mpcommonwealth.site/_next/:path*"
+      "destination": "https://permitaio.com/_next/:path*"
     },
     {
       "source": "/favicon.svg",
       "has": [{ "type": "host", "value": "(?:www\\.)?thepermitcloser\\.com" }],
-      "destination": "https://mpcommonwealth.site/favicon.svg"
+      "destination": "https://permitaio.com/favicon.svg"
     },
     {
       "source": "/",
